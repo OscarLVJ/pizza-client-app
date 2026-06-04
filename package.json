@@ -1,0 +1,48 @@
+{
+  "name": "Following brian holt react course",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "coverage": "vitest --coverage",
+    "build": "vite build",
+    "dev": "vite",
+    "format": "prettier --write \"src/**/*.{js,jsx}\"",
+    "lint": "eslint",
+    "preview": "vite preview",
+    "test": "vitest",
+    "test:ui": "vitest --ui"
+  },
+  "keywords": [],
+  "type": "module",
+  "author": "Oscar Valverde",
+  "license": "Apache-2.0",
+  "description": "Followed Brian Holt's React v9 course on FrontendMasters.",
+  "devDependencies": {
+    "@tanstack/eslint-plugin-query": "^5.101.0",
+    "@tanstack/router-devtools": "^1.167.0",
+    "@tanstack/router-plugin": "^1.168.14",
+    "@testing-library/react": "^16.3.2",
+    "@vitejs/plugin-react": "^6.0.2",
+    "@vitest/browser": "^4.1.8",
+    "@vitest/coverage-v8": "^4.1.8",
+    "@vitest/ui": "^4.1.8",
+    "eslint": "^10.4.1",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-react": "^7.37.5",
+    "globals": "^17.6.0",
+    "happy-dom": "^20.9.0",
+    "playwright": "^1.60.0",
+    "prettier": "^3.8.3",
+    "vite": "^8.0.16",
+    "vitest": "^4.1.8",
+    "vitest-browser-react": "^2.2.0",
+    "vitest-fetch-mock": "^0.4.5"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.101.0",
+    "@tanstack/react-query-devtools": "^5.101.0",
+    "@tanstack/react-router": "^1.170.11",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  }
+}
